@@ -1,0 +1,7 @@
+#ifndef UTILITY_COMMON_HPP
+#define UTILITY_COMMON_HPP
+
+#define MKM_NAMESPACE_BEGIN namespace mkm {
+#define MKM_NAMESPACE_END }
+
+#endif //UTILITY_COMMON_HPP
